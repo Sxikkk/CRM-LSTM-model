@@ -1,0 +1,2931 @@
+{
+  "organization_id": "61111111-1111-1111-1111-111111111111",
+  "model_version": "lstm-v1",
+  "lookback_days": 365,
+  "trained_at_utc": "2026-04-16T13:08:22.423820+00:00",
+  "source_rows_count": 365,
+  "period_from_utc": "2025-04-17T00:00:00+00:00",
+  "period_to_utc": "2026-04-16T00:00:00+00:00",
+  "rows": [
+    {
+      "metric_date": "2025-04-17",
+      "created_count": 16,
+      "completed_count": 11,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "336128"
+    },
+    {
+      "metric_date": "2025-04-18",
+      "created_count": 17,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "355651"
+    },
+    {
+      "metric_date": "2025-04-19",
+      "created_count": 10,
+      "completed_count": 7,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "302747"
+    },
+    {
+      "metric_date": "2025-04-20",
+      "created_count": 18,
+      "completed_count": 7,
+      "overdue_count": 4,
+      "in_progress_count": 16,
+      "revenue_amount": "362090"
+    },
+    {
+      "metric_date": "2025-04-21",
+      "created_count": 23,
+      "completed_count": 17,
+      "overdue_count": 3,
+      "in_progress_count": 9,
+      "revenue_amount": "403118"
+    },
+    {
+      "metric_date": "2025-04-22",
+      "created_count": 19,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 13,
+      "revenue_amount": "361196"
+    },
+    {
+      "metric_date": "2025-04-23",
+      "created_count": 20,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "369559"
+    },
+    {
+      "metric_date": "2025-04-24",
+      "created_count": 16,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 4,
+      "revenue_amount": "347526"
+    },
+    {
+      "metric_date": "2025-04-25",
+      "created_count": 20,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "377608"
+    },
+    {
+      "metric_date": "2025-04-26",
+      "created_count": 19,
+      "completed_count": 8,
+      "overdue_count": 6,
+      "in_progress_count": 11,
+      "revenue_amount": "362178"
+    },
+    {
+      "metric_date": "2025-04-27",
+      "created_count": 15,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 8,
+      "revenue_amount": "324558"
+    },
+    {
+      "metric_date": "2025-04-28",
+      "created_count": 15,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 1,
+      "revenue_amount": "340256"
+    },
+    {
+      "metric_date": "2025-04-29",
+      "created_count": 17,
+      "completed_count": 17,
+      "overdue_count": 3,
+      "in_progress_count": 3,
+      "revenue_amount": "382160"
+    },
+    {
+      "metric_date": "2025-04-30",
+      "created_count": 21,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 10,
+      "revenue_amount": "360230"
+    },
+    {
+      "metric_date": "2025-05-01",
+      "created_count": 20,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 11,
+      "revenue_amount": "390284"
+    },
+    {
+      "metric_date": "2025-05-02",
+      "created_count": 19,
+      "completed_count": 14,
+      "overdue_count": 5,
+      "in_progress_count": 8,
+      "revenue_amount": "358691"
+    },
+    {
+      "metric_date": "2025-05-03",
+      "created_count": 19,
+      "completed_count": 11,
+      "overdue_count": 4,
+      "in_progress_count": 14,
+      "revenue_amount": "337165"
+    },
+    {
+      "metric_date": "2025-05-04",
+      "created_count": 14,
+      "completed_count": 8,
+      "overdue_count": 4,
+      "in_progress_count": 9,
+      "revenue_amount": "323546"
+    },
+    {
+      "metric_date": "2025-05-05",
+      "created_count": 17,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 3,
+      "revenue_amount": "378454"
+    },
+    {
+      "metric_date": "2025-05-06",
+      "created_count": 23,
+      "completed_count": 18,
+      "overdue_count": 5,
+      "in_progress_count": 6,
+      "revenue_amount": "384359"
+    },
+    {
+      "metric_date": "2025-05-07",
+      "created_count": 18,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 8,
+      "revenue_amount": "377811"
+    },
+    {
+      "metric_date": "2025-05-08",
+      "created_count": 22,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "372065"
+    },
+    {
+      "metric_date": "2025-05-09",
+      "created_count": 24,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "376587"
+    },
+    {
+      "metric_date": "2025-05-10",
+      "created_count": 13,
+      "completed_count": 10,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "351596"
+    },
+    {
+      "metric_date": "2025-05-11",
+      "created_count": 18,
+      "completed_count": 9,
+      "overdue_count": 6,
+      "in_progress_count": 12,
+      "revenue_amount": "363552"
+    },
+    {
+      "metric_date": "2025-05-12",
+      "created_count": 24,
+      "completed_count": 20,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "376752"
+    },
+    {
+      "metric_date": "2025-05-13",
+      "created_count": 18,
+      "completed_count": 20,
+      "overdue_count": 3,
+      "in_progress_count": 4,
+      "revenue_amount": "394006"
+    },
+    {
+      "metric_date": "2025-05-14",
+      "created_count": 22,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "363365"
+    },
+    {
+      "metric_date": "2025-05-15",
+      "created_count": 24,
+      "completed_count": 13,
+      "overdue_count": 5,
+      "in_progress_count": 15,
+      "revenue_amount": "408435"
+    },
+    {
+      "metric_date": "2025-05-16",
+      "created_count": 19,
+      "completed_count": 21,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "399479"
+    },
+    {
+      "metric_date": "2025-05-17",
+      "created_count": 14,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 0,
+      "revenue_amount": "348004"
+    },
+    {
+      "metric_date": "2025-05-18",
+      "created_count": 12,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 1,
+      "revenue_amount": "336743"
+    },
+    {
+      "metric_date": "2025-05-19",
+      "created_count": 22,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 13,
+      "revenue_amount": "365653"
+    },
+    {
+      "metric_date": "2025-05-20",
+      "created_count": 18,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 11,
+      "revenue_amount": "334661"
+    },
+    {
+      "metric_date": "2025-05-21",
+      "created_count": 16,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "373911"
+    },
+    {
+      "metric_date": "2025-05-22",
+      "created_count": 17,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "341321"
+    },
+    {
+      "metric_date": "2025-05-23",
+      "created_count": 19,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 1,
+      "revenue_amount": "388843"
+    },
+    {
+      "metric_date": "2025-05-24",
+      "created_count": 13,
+      "completed_count": 11,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "352090"
+    },
+    {
+      "metric_date": "2025-05-25",
+      "created_count": 16,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 2,
+      "revenue_amount": "345246"
+    },
+    {
+      "metric_date": "2025-05-26",
+      "created_count": 18,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "370555"
+    },
+    {
+      "metric_date": "2025-05-27",
+      "created_count": 23,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 9,
+      "revenue_amount": "361652"
+    },
+    {
+      "metric_date": "2025-05-28",
+      "created_count": 15,
+      "completed_count": 14,
+      "overdue_count": 1,
+      "in_progress_count": 1,
+      "revenue_amount": "346654"
+    },
+    {
+      "metric_date": "2025-05-29",
+      "created_count": 17,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 0,
+      "revenue_amount": "389342"
+    },
+    {
+      "metric_date": "2025-05-30",
+      "created_count": 23,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 14,
+      "revenue_amount": "394423"
+    },
+    {
+      "metric_date": "2025-05-31",
+      "created_count": 18,
+      "completed_count": 11,
+      "overdue_count": 5,
+      "in_progress_count": 13,
+      "revenue_amount": "356177"
+    },
+    {
+      "metric_date": "2025-06-01",
+      "created_count": 14,
+      "completed_count": 9,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "336749"
+    },
+    {
+      "metric_date": "2025-06-02",
+      "created_count": 21,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "406780"
+    },
+    {
+      "metric_date": "2025-06-03",
+      "created_count": 16,
+      "completed_count": 13,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "374224"
+    },
+    {
+      "metric_date": "2025-06-04",
+      "created_count": 21,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 9,
+      "revenue_amount": "358965"
+    },
+    {
+      "metric_date": "2025-06-05",
+      "created_count": 24,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 8,
+      "revenue_amount": "385525"
+    },
+    {
+      "metric_date": "2025-06-06",
+      "created_count": 20,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "362440"
+    },
+    {
+      "metric_date": "2025-06-07",
+      "created_count": 18,
+      "completed_count": 16,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "384738"
+    },
+    {
+      "metric_date": "2025-06-08",
+      "created_count": 19,
+      "completed_count": 8,
+      "overdue_count": 3,
+      "in_progress_count": 17,
+      "revenue_amount": "341491"
+    },
+    {
+      "metric_date": "2025-06-09",
+      "created_count": 19,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 4,
+      "revenue_amount": "365008"
+    },
+    {
+      "metric_date": "2025-06-10",
+      "created_count": 23,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 14,
+      "revenue_amount": "352141"
+    },
+    {
+      "metric_date": "2025-06-11",
+      "created_count": 23,
+      "completed_count": 16,
+      "overdue_count": 5,
+      "in_progress_count": 9,
+      "revenue_amount": "389722"
+    },
+    {
+      "metric_date": "2025-06-12",
+      "created_count": 25,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "396945"
+    },
+    {
+      "metric_date": "2025-06-13",
+      "created_count": 20,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 12,
+      "revenue_amount": "363052"
+    },
+    {
+      "metric_date": "2025-06-14",
+      "created_count": 12,
+      "completed_count": 8,
+      "overdue_count": 5,
+      "in_progress_count": 8,
+      "revenue_amount": "332807"
+    },
+    {
+      "metric_date": "2025-06-15",
+      "created_count": 14,
+      "completed_count": 8,
+      "overdue_count": 2,
+      "in_progress_count": 12,
+      "revenue_amount": "318178"
+    },
+    {
+      "metric_date": "2025-06-16",
+      "created_count": 16,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "331856"
+    },
+    {
+      "metric_date": "2025-06-17",
+      "created_count": 18,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "372581"
+    },
+    {
+      "metric_date": "2025-06-18",
+      "created_count": 23,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "405891"
+    },
+    {
+      "metric_date": "2025-06-19",
+      "created_count": 20,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 9,
+      "revenue_amount": "353577"
+    },
+    {
+      "metric_date": "2025-06-20",
+      "created_count": 19,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "355754"
+    },
+    {
+      "metric_date": "2025-06-21",
+      "created_count": 10,
+      "completed_count": 14,
+      "overdue_count": 1,
+      "in_progress_count": 0,
+      "revenue_amount": "340234"
+    },
+    {
+      "metric_date": "2025-06-22",
+      "created_count": 13,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 0,
+      "revenue_amount": "342372"
+    },
+    {
+      "metric_date": "2025-06-23",
+      "created_count": 16,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 4,
+      "revenue_amount": "339338"
+    },
+    {
+      "metric_date": "2025-06-24",
+      "created_count": 22,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "408358"
+    },
+    {
+      "metric_date": "2025-06-25",
+      "created_count": 23,
+      "completed_count": 11,
+      "overdue_count": 5,
+      "in_progress_count": 17,
+      "revenue_amount": "356288"
+    },
+    {
+      "metric_date": "2025-06-26",
+      "created_count": 17,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "384155"
+    },
+    {
+      "metric_date": "2025-06-27",
+      "created_count": 23,
+      "completed_count": 13,
+      "overdue_count": 5,
+      "in_progress_count": 12,
+      "revenue_amount": "394138"
+    },
+    {
+      "metric_date": "2025-06-28",
+      "created_count": 14,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "357565"
+    },
+    {
+      "metric_date": "2025-06-29",
+      "created_count": 15,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 2,
+      "revenue_amount": "330829"
+    },
+    {
+      "metric_date": "2025-06-30",
+      "created_count": 17,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 0,
+      "revenue_amount": "343232"
+    },
+    {
+      "metric_date": "2025-07-01",
+      "created_count": 21,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "397577"
+    },
+    {
+      "metric_date": "2025-07-02",
+      "created_count": 23,
+      "completed_count": 20,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "372633"
+    },
+    {
+      "metric_date": "2025-07-03",
+      "created_count": 17,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 8,
+      "revenue_amount": "332861"
+    },
+    {
+      "metric_date": "2025-07-04",
+      "created_count": 21,
+      "completed_count": 20,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "372352"
+    },
+    {
+      "metric_date": "2025-07-05",
+      "created_count": 11,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 5,
+      "revenue_amount": "306614"
+    },
+    {
+      "metric_date": "2025-07-06",
+      "created_count": 16,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 10,
+      "revenue_amount": "328236"
+    },
+    {
+      "metric_date": "2025-07-07",
+      "created_count": 21,
+      "completed_count": 20,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "413117"
+    },
+    {
+      "metric_date": "2025-07-08",
+      "created_count": 18,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "351103"
+    },
+    {
+      "metric_date": "2025-07-09",
+      "created_count": 23,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 16,
+      "revenue_amount": "373770"
+    },
+    {
+      "metric_date": "2025-07-10",
+      "created_count": 23,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 9,
+      "revenue_amount": "405458"
+    },
+    {
+      "metric_date": "2025-07-11",
+      "created_count": 18,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "377847"
+    },
+    {
+      "metric_date": "2025-07-12",
+      "created_count": 15,
+      "completed_count": 11,
+      "overdue_count": 5,
+      "in_progress_count": 6,
+      "revenue_amount": "337500"
+    },
+    {
+      "metric_date": "2025-07-13",
+      "created_count": 15,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "330156"
+    },
+    {
+      "metric_date": "2025-07-14",
+      "created_count": 23,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "371549"
+    },
+    {
+      "metric_date": "2025-07-15",
+      "created_count": 21,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "394141"
+    },
+    {
+      "metric_date": "2025-07-16",
+      "created_count": 20,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "349202"
+    },
+    {
+      "metric_date": "2025-07-17",
+      "created_count": 19,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 12,
+      "revenue_amount": "361979"
+    },
+    {
+      "metric_date": "2025-07-18",
+      "created_count": 20,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "383516"
+    },
+    {
+      "metric_date": "2025-07-19",
+      "created_count": 11,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 0,
+      "revenue_amount": "309408"
+    },
+    {
+      "metric_date": "2025-07-20",
+      "created_count": 16,
+      "completed_count": 7,
+      "overdue_count": 3,
+      "in_progress_count": 11,
+      "revenue_amount": "339765"
+    },
+    {
+      "metric_date": "2025-07-21",
+      "created_count": 16,
+      "completed_count": 16,
+      "overdue_count": 3,
+      "in_progress_count": 5,
+      "revenue_amount": "342167"
+    },
+    {
+      "metric_date": "2025-07-22",
+      "created_count": 19,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 5,
+      "revenue_amount": "380264"
+    },
+    {
+      "metric_date": "2025-07-23",
+      "created_count": 20,
+      "completed_count": 17,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "360841"
+    },
+    {
+      "metric_date": "2025-07-24",
+      "created_count": 18,
+      "completed_count": 17,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "393529"
+    },
+    {
+      "metric_date": "2025-07-25",
+      "created_count": 17,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "335526"
+    },
+    {
+      "metric_date": "2025-07-26",
+      "created_count": 15,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "355509"
+    },
+    {
+      "metric_date": "2025-07-27",
+      "created_count": 16,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "373277"
+    },
+    {
+      "metric_date": "2025-07-28",
+      "created_count": 19,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "401731"
+    },
+    {
+      "metric_date": "2025-07-29",
+      "created_count": 18,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 10,
+      "revenue_amount": "375506"
+    },
+    {
+      "metric_date": "2025-07-30",
+      "created_count": 21,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 13,
+      "revenue_amount": "366843"
+    },
+    {
+      "metric_date": "2025-07-31",
+      "created_count": 19,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "346528"
+    },
+    {
+      "metric_date": "2025-08-01",
+      "created_count": 19,
+      "completed_count": 19,
+      "overdue_count": 1,
+      "in_progress_count": 3,
+      "revenue_amount": "380660"
+    },
+    {
+      "metric_date": "2025-08-02",
+      "created_count": 14,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 3,
+      "revenue_amount": "336989"
+    },
+    {
+      "metric_date": "2025-08-03",
+      "created_count": 13,
+      "completed_count": 8,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "329862"
+    },
+    {
+      "metric_date": "2025-08-04",
+      "created_count": 19,
+      "completed_count": 14,
+      "overdue_count": 5,
+      "in_progress_count": 5,
+      "revenue_amount": "377530"
+    },
+    {
+      "metric_date": "2025-08-05",
+      "created_count": 19,
+      "completed_count": 13,
+      "overdue_count": 5,
+      "in_progress_count": 7,
+      "revenue_amount": "368950"
+    },
+    {
+      "metric_date": "2025-08-06",
+      "created_count": 24,
+      "completed_count": 20,
+      "overdue_count": 4,
+      "in_progress_count": 10,
+      "revenue_amount": "405004"
+    },
+    {
+      "metric_date": "2025-08-07",
+      "created_count": 24,
+      "completed_count": 18,
+      "overdue_count": 5,
+      "in_progress_count": 7,
+      "revenue_amount": "419736"
+    },
+    {
+      "metric_date": "2025-08-08",
+      "created_count": 24,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "389703"
+    },
+    {
+      "metric_date": "2025-08-09",
+      "created_count": 16,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "349679"
+    },
+    {
+      "metric_date": "2025-08-10",
+      "created_count": 16,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "350225"
+    },
+    {
+      "metric_date": "2025-08-11",
+      "created_count": 20,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "385399"
+    },
+    {
+      "metric_date": "2025-08-12",
+      "created_count": 18,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "364602"
+    },
+    {
+      "metric_date": "2025-08-13",
+      "created_count": 19,
+      "completed_count": 16,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "372712"
+    },
+    {
+      "metric_date": "2025-08-14",
+      "created_count": 22,
+      "completed_count": 21,
+      "overdue_count": 4,
+      "in_progress_count": 4,
+      "revenue_amount": "374580"
+    },
+    {
+      "metric_date": "2025-08-15",
+      "created_count": 18,
+      "completed_count": 17,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "382778"
+    },
+    {
+      "metric_date": "2025-08-16",
+      "created_count": 10,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "325552"
+    },
+    {
+      "metric_date": "2025-08-17",
+      "created_count": 14,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "367489"
+    },
+    {
+      "metric_date": "2025-08-18",
+      "created_count": 23,
+      "completed_count": 14,
+      "overdue_count": 5,
+      "in_progress_count": 10,
+      "revenue_amount": "374887"
+    },
+    {
+      "metric_date": "2025-08-19",
+      "created_count": 21,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "381028"
+    },
+    {
+      "metric_date": "2025-08-20",
+      "created_count": 21,
+      "completed_count": 13,
+      "overdue_count": 5,
+      "in_progress_count": 9,
+      "revenue_amount": "387280"
+    },
+    {
+      "metric_date": "2025-08-21",
+      "created_count": 23,
+      "completed_count": 11,
+      "overdue_count": 6,
+      "in_progress_count": 16,
+      "revenue_amount": "386487"
+    },
+    {
+      "metric_date": "2025-08-22",
+      "created_count": 15,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 4,
+      "revenue_amount": "350257"
+    },
+    {
+      "metric_date": "2025-08-23",
+      "created_count": 13,
+      "completed_count": 7,
+      "overdue_count": 4,
+      "in_progress_count": 9,
+      "revenue_amount": "320953"
+    },
+    {
+      "metric_date": "2025-08-24",
+      "created_count": 14,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 2,
+      "revenue_amount": "370887"
+    },
+    {
+      "metric_date": "2025-08-25",
+      "created_count": 21,
+      "completed_count": 15,
+      "overdue_count": 5,
+      "in_progress_count": 8,
+      "revenue_amount": "356867"
+    },
+    {
+      "metric_date": "2025-08-26",
+      "created_count": 22,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 13,
+      "revenue_amount": "360194"
+    },
+    {
+      "metric_date": "2025-08-27",
+      "created_count": 17,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "338565"
+    },
+    {
+      "metric_date": "2025-08-28",
+      "created_count": 16,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "357535"
+    },
+    {
+      "metric_date": "2025-08-29",
+      "created_count": 17,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "352293"
+    },
+    {
+      "metric_date": "2025-08-30",
+      "created_count": 16,
+      "completed_count": 10,
+      "overdue_count": 2,
+      "in_progress_count": 12,
+      "revenue_amount": "329732"
+    },
+    {
+      "metric_date": "2025-08-31",
+      "created_count": 15,
+      "completed_count": 9,
+      "overdue_count": 2,
+      "in_progress_count": 8,
+      "revenue_amount": "350235"
+    },
+    {
+      "metric_date": "2025-09-01",
+      "created_count": 22,
+      "completed_count": 18,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "401803"
+    },
+    {
+      "metric_date": "2025-09-02",
+      "created_count": 19,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 12,
+      "revenue_amount": "383343"
+    },
+    {
+      "metric_date": "2025-09-03",
+      "created_count": 17,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 9,
+      "revenue_amount": "356074"
+    },
+    {
+      "metric_date": "2025-09-04",
+      "created_count": 21,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "374028"
+    },
+    {
+      "metric_date": "2025-09-05",
+      "created_count": 23,
+      "completed_count": 13,
+      "overdue_count": 6,
+      "in_progress_count": 12,
+      "revenue_amount": "396153"
+    },
+    {
+      "metric_date": "2025-09-06",
+      "created_count": 18,
+      "completed_count": 10,
+      "overdue_count": 5,
+      "in_progress_count": 9,
+      "revenue_amount": "375090"
+    },
+    {
+      "metric_date": "2025-09-07",
+      "created_count": 20,
+      "completed_count": 12,
+      "overdue_count": 5,
+      "in_progress_count": 11,
+      "revenue_amount": "368545"
+    },
+    {
+      "metric_date": "2025-09-08",
+      "created_count": 21,
+      "completed_count": 17,
+      "overdue_count": 3,
+      "in_progress_count": 10,
+      "revenue_amount": "362179"
+    },
+    {
+      "metric_date": "2025-09-09",
+      "created_count": 21,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 8,
+      "revenue_amount": "391955"
+    },
+    {
+      "metric_date": "2025-09-10",
+      "created_count": 23,
+      "completed_count": 17,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "385800"
+    },
+    {
+      "metric_date": "2025-09-11",
+      "created_count": 19,
+      "completed_count": 20,
+      "overdue_count": 2,
+      "in_progress_count": 1,
+      "revenue_amount": "372931"
+    },
+    {
+      "metric_date": "2025-09-12",
+      "created_count": 22,
+      "completed_count": 17,
+      "overdue_count": 4,
+      "in_progress_count": 9,
+      "revenue_amount": "361165"
+    },
+    {
+      "metric_date": "2025-09-13",
+      "created_count": 20,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 10,
+      "revenue_amount": "384690"
+    },
+    {
+      "metric_date": "2025-09-14",
+      "created_count": 16,
+      "completed_count": 14,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "360201"
+    },
+    {
+      "metric_date": "2025-09-15",
+      "created_count": 22,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "382283"
+    },
+    {
+      "metric_date": "2025-09-16",
+      "created_count": 18,
+      "completed_count": 17,
+      "overdue_count": 2,
+      "in_progress_count": 3,
+      "revenue_amount": "388013"
+    },
+    {
+      "metric_date": "2025-09-17",
+      "created_count": 20,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 5,
+      "revenue_amount": "403885"
+    },
+    {
+      "metric_date": "2025-09-18",
+      "created_count": 23,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 12,
+      "revenue_amount": "391736"
+    },
+    {
+      "metric_date": "2025-09-19",
+      "created_count": 19,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 5,
+      "revenue_amount": "351407"
+    },
+    {
+      "metric_date": "2025-09-20",
+      "created_count": 13,
+      "completed_count": 12,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "347118"
+    },
+    {
+      "metric_date": "2025-09-21",
+      "created_count": 12,
+      "completed_count": 10,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "334732"
+    },
+    {
+      "metric_date": "2025-09-22",
+      "created_count": 19,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 0,
+      "revenue_amount": "366221"
+    },
+    {
+      "metric_date": "2025-09-23",
+      "created_count": 19,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "360809"
+    },
+    {
+      "metric_date": "2025-09-24",
+      "created_count": 15,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 0,
+      "revenue_amount": "340482"
+    },
+    {
+      "metric_date": "2025-09-25",
+      "created_count": 15,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 1,
+      "revenue_amount": "345775"
+    },
+    {
+      "metric_date": "2025-09-26",
+      "created_count": 23,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 15,
+      "revenue_amount": "370634"
+    },
+    {
+      "metric_date": "2025-09-27",
+      "created_count": 18,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "349082"
+    },
+    {
+      "metric_date": "2025-09-28",
+      "created_count": 11,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "308282"
+    },
+    {
+      "metric_date": "2025-09-29",
+      "created_count": 22,
+      "completed_count": 19,
+      "overdue_count": 1,
+      "in_progress_count": 7,
+      "revenue_amount": "406751"
+    },
+    {
+      "metric_date": "2025-09-30",
+      "created_count": 16,
+      "completed_count": 14,
+      "overdue_count": 2,
+      "in_progress_count": 8,
+      "revenue_amount": "365886"
+    },
+    {
+      "metric_date": "2025-10-01",
+      "created_count": 20,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "379073"
+    },
+    {
+      "metric_date": "2025-10-02",
+      "created_count": 22,
+      "completed_count": 15,
+      "overdue_count": 5,
+      "in_progress_count": 10,
+      "revenue_amount": "384514"
+    },
+    {
+      "metric_date": "2025-10-03",
+      "created_count": 20,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "395699"
+    },
+    {
+      "metric_date": "2025-10-04",
+      "created_count": 11,
+      "completed_count": 9,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "310329"
+    },
+    {
+      "metric_date": "2025-10-05",
+      "created_count": 15,
+      "completed_count": 9,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "323891"
+    },
+    {
+      "metric_date": "2025-10-06",
+      "created_count": 24,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "385272"
+    },
+    {
+      "metric_date": "2025-10-07",
+      "created_count": 24,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "388670"
+    },
+    {
+      "metric_date": "2025-10-08",
+      "created_count": 21,
+      "completed_count": 16,
+      "overdue_count": 5,
+      "in_progress_count": 5,
+      "revenue_amount": "399048"
+    },
+    {
+      "metric_date": "2025-10-09",
+      "created_count": 20,
+      "completed_count": 16,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "357521"
+    },
+    {
+      "metric_date": "2025-10-10",
+      "created_count": 25,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 12,
+      "revenue_amount": "376821"
+    },
+    {
+      "metric_date": "2025-10-11",
+      "created_count": 13,
+      "completed_count": 8,
+      "overdue_count": 3,
+      "in_progress_count": 11,
+      "revenue_amount": "322159"
+    },
+    {
+      "metric_date": "2025-10-12",
+      "created_count": 16,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "376633"
+    },
+    {
+      "metric_date": "2025-10-13",
+      "created_count": 21,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "396888"
+    },
+    {
+      "metric_date": "2025-10-14",
+      "created_count": 22,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 8,
+      "revenue_amount": "365612"
+    },
+    {
+      "metric_date": "2025-10-15",
+      "created_count": 21,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "359985"
+    },
+    {
+      "metric_date": "2025-10-16",
+      "created_count": 18,
+      "completed_count": 11,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "332136"
+    },
+    {
+      "metric_date": "2025-10-17",
+      "created_count": 17,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 1,
+      "revenue_amount": "354894"
+    },
+    {
+      "metric_date": "2025-10-18",
+      "created_count": 16,
+      "completed_count": 14,
+      "overdue_count": 1,
+      "in_progress_count": 5,
+      "revenue_amount": "351803"
+    },
+    {
+      "metric_date": "2025-10-19",
+      "created_count": 16,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 9,
+      "revenue_amount": "330855"
+    },
+    {
+      "metric_date": "2025-10-20",
+      "created_count": 17,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "370471"
+    },
+    {
+      "metric_date": "2025-10-21",
+      "created_count": 19,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 5,
+      "revenue_amount": "354271"
+    },
+    {
+      "metric_date": "2025-10-22",
+      "created_count": 20,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "373988"
+    },
+    {
+      "metric_date": "2025-10-23",
+      "created_count": 23,
+      "completed_count": 11,
+      "overdue_count": 6,
+      "in_progress_count": 15,
+      "revenue_amount": "353052"
+    },
+    {
+      "metric_date": "2025-10-24",
+      "created_count": 18,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 3,
+      "revenue_amount": "399074"
+    },
+    {
+      "metric_date": "2025-10-25",
+      "created_count": 18,
+      "completed_count": 14,
+      "overdue_count": 1,
+      "in_progress_count": 5,
+      "revenue_amount": "354501"
+    },
+    {
+      "metric_date": "2025-10-26",
+      "created_count": 19,
+      "completed_count": 9,
+      "overdue_count": 5,
+      "in_progress_count": 13,
+      "revenue_amount": "374260"
+    },
+    {
+      "metric_date": "2025-10-27",
+      "created_count": 23,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 16,
+      "revenue_amount": "391903"
+    },
+    {
+      "metric_date": "2025-10-28",
+      "created_count": 19,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 9,
+      "revenue_amount": "341896"
+    },
+    {
+      "metric_date": "2025-10-29",
+      "created_count": 24,
+      "completed_count": 18,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "378435"
+    },
+    {
+      "metric_date": "2025-10-30",
+      "created_count": 23,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 13,
+      "revenue_amount": "401463"
+    },
+    {
+      "metric_date": "2025-10-31",
+      "created_count": 20,
+      "completed_count": 20,
+      "overdue_count": 3,
+      "in_progress_count": 3,
+      "revenue_amount": "391621"
+    },
+    {
+      "metric_date": "2025-11-01",
+      "created_count": 18,
+      "completed_count": 11,
+      "overdue_count": 5,
+      "in_progress_count": 11,
+      "revenue_amount": "338979"
+    },
+    {
+      "metric_date": "2025-11-02",
+      "created_count": 17,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 12,
+      "revenue_amount": "330075"
+    },
+    {
+      "metric_date": "2025-11-03",
+      "created_count": 20,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 8,
+      "revenue_amount": "388275"
+    },
+    {
+      "metric_date": "2025-11-04",
+      "created_count": 20,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 13,
+      "revenue_amount": "359566"
+    },
+    {
+      "metric_date": "2025-11-05",
+      "created_count": 23,
+      "completed_count": 14,
+      "overdue_count": 6,
+      "in_progress_count": 13,
+      "revenue_amount": "388741"
+    },
+    {
+      "metric_date": "2025-11-06",
+      "created_count": 22,
+      "completed_count": 17,
+      "overdue_count": 5,
+      "in_progress_count": 8,
+      "revenue_amount": "381588"
+    },
+    {
+      "metric_date": "2025-11-07",
+      "created_count": 20,
+      "completed_count": 15,
+      "overdue_count": 5,
+      "in_progress_count": 6,
+      "revenue_amount": "374420"
+    },
+    {
+      "metric_date": "2025-11-08",
+      "created_count": 12,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 4,
+      "revenue_amount": "335484"
+    },
+    {
+      "metric_date": "2025-11-09",
+      "created_count": 18,
+      "completed_count": 10,
+      "overdue_count": 5,
+      "in_progress_count": 8,
+      "revenue_amount": "335273"
+    },
+    {
+      "metric_date": "2025-11-10",
+      "created_count": 25,
+      "completed_count": 18,
+      "overdue_count": 2,
+      "in_progress_count": 13,
+      "revenue_amount": "403855"
+    },
+    {
+      "metric_date": "2025-11-11",
+      "created_count": 18,
+      "completed_count": 21,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "401846"
+    },
+    {
+      "metric_date": "2025-11-12",
+      "created_count": 19,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 0,
+      "revenue_amount": "384268"
+    },
+    {
+      "metric_date": "2025-11-13",
+      "created_count": 19,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "351263"
+    },
+    {
+      "metric_date": "2025-11-14",
+      "created_count": 20,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 3,
+      "revenue_amount": "398577"
+    },
+    {
+      "metric_date": "2025-11-15",
+      "created_count": 17,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "339984"
+    },
+    {
+      "metric_date": "2025-11-16",
+      "created_count": 13,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "315423"
+    },
+    {
+      "metric_date": "2025-11-17",
+      "created_count": 21,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 12,
+      "revenue_amount": "354902"
+    },
+    {
+      "metric_date": "2025-11-18",
+      "created_count": 19,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "337177"
+    },
+    {
+      "metric_date": "2025-11-19",
+      "created_count": 19,
+      "completed_count": 16,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "355540"
+    },
+    {
+      "metric_date": "2025-11-20",
+      "created_count": 18,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 3,
+      "revenue_amount": "394182"
+    },
+    {
+      "metric_date": "2025-11-21",
+      "created_count": 17,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "370443"
+    },
+    {
+      "metric_date": "2025-11-22",
+      "created_count": 17,
+      "completed_count": 10,
+      "overdue_count": 5,
+      "in_progress_count": 11,
+      "revenue_amount": "332379"
+    },
+    {
+      "metric_date": "2025-11-23",
+      "created_count": 14,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 3,
+      "revenue_amount": "337733"
+    },
+    {
+      "metric_date": "2025-11-24",
+      "created_count": 15,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 2,
+      "revenue_amount": "370821"
+    },
+    {
+      "metric_date": "2025-11-25",
+      "created_count": 18,
+      "completed_count": 12,
+      "overdue_count": 5,
+      "in_progress_count": 8,
+      "revenue_amount": "370507"
+    },
+    {
+      "metric_date": "2025-11-26",
+      "created_count": 20,
+      "completed_count": 17,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "372299"
+    },
+    {
+      "metric_date": "2025-11-27",
+      "created_count": 19,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 1,
+      "revenue_amount": "366545"
+    },
+    {
+      "metric_date": "2025-11-28",
+      "created_count": 22,
+      "completed_count": 17,
+      "overdue_count": 4,
+      "in_progress_count": 10,
+      "revenue_amount": "379848"
+    },
+    {
+      "metric_date": "2025-11-29",
+      "created_count": 11,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 0,
+      "revenue_amount": "346088"
+    },
+    {
+      "metric_date": "2025-11-30",
+      "created_count": 11,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 2,
+      "revenue_amount": "326581"
+    },
+    {
+      "metric_date": "2025-12-01",
+      "created_count": 21,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 10,
+      "revenue_amount": "367925"
+    },
+    {
+      "metric_date": "2025-12-02",
+      "created_count": 18,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "363389"
+    },
+    {
+      "metric_date": "2025-12-03",
+      "created_count": 16,
+      "completed_count": 17,
+      "overdue_count": 2,
+      "in_progress_count": 0,
+      "revenue_amount": "355840"
+    },
+    {
+      "metric_date": "2025-12-04",
+      "created_count": 21,
+      "completed_count": 18,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "367661"
+    },
+    {
+      "metric_date": "2025-12-05",
+      "created_count": 24,
+      "completed_count": 17,
+      "overdue_count": 4,
+      "in_progress_count": 13,
+      "revenue_amount": "379283"
+    },
+    {
+      "metric_date": "2025-12-06",
+      "created_count": 16,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "353698"
+    },
+    {
+      "metric_date": "2025-12-07",
+      "created_count": 13,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 0,
+      "revenue_amount": "368924"
+    },
+    {
+      "metric_date": "2025-12-08",
+      "created_count": 20,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 2,
+      "revenue_amount": "380858"
+    },
+    {
+      "metric_date": "2025-12-09",
+      "created_count": 17,
+      "completed_count": 16,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "362155"
+    },
+    {
+      "metric_date": "2025-12-10",
+      "created_count": 21,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 2,
+      "revenue_amount": "405726"
+    },
+    {
+      "metric_date": "2025-12-11",
+      "created_count": 20,
+      "completed_count": 20,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "396792"
+    },
+    {
+      "metric_date": "2025-12-12",
+      "created_count": 22,
+      "completed_count": 16,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "388426"
+    },
+    {
+      "metric_date": "2025-12-13",
+      "created_count": 14,
+      "completed_count": 13,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "321471"
+    },
+    {
+      "metric_date": "2025-12-14",
+      "created_count": 10,
+      "completed_count": 11,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "303869"
+    },
+    {
+      "metric_date": "2025-12-15",
+      "created_count": 18,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 2,
+      "revenue_amount": "379229"
+    },
+    {
+      "metric_date": "2025-12-16",
+      "created_count": 20,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "406145"
+    },
+    {
+      "metric_date": "2025-12-17",
+      "created_count": 17,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "372569"
+    },
+    {
+      "metric_date": "2025-12-18",
+      "created_count": 21,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "375783"
+    },
+    {
+      "metric_date": "2025-12-19",
+      "created_count": 18,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 1,
+      "revenue_amount": "370768"
+    },
+    {
+      "metric_date": "2025-12-20",
+      "created_count": 11,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 0,
+      "revenue_amount": "330092"
+    },
+    {
+      "metric_date": "2025-12-21",
+      "created_count": 15,
+      "completed_count": 10,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "344800"
+    },
+    {
+      "metric_date": "2025-12-22",
+      "created_count": 16,
+      "completed_count": 14,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "350856"
+    },
+    {
+      "metric_date": "2025-12-23",
+      "created_count": 18,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 5,
+      "revenue_amount": "370820"
+    },
+    {
+      "metric_date": "2025-12-24",
+      "created_count": 18,
+      "completed_count": 14,
+      "overdue_count": 2,
+      "in_progress_count": 6,
+      "revenue_amount": "346670"
+    },
+    {
+      "metric_date": "2025-12-25",
+      "created_count": 16,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 2,
+      "revenue_amount": "366903"
+    },
+    {
+      "metric_date": "2025-12-26",
+      "created_count": 20,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 12,
+      "revenue_amount": "344189"
+    },
+    {
+      "metric_date": "2025-12-27",
+      "created_count": 13,
+      "completed_count": 8,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "317593"
+    },
+    {
+      "metric_date": "2025-12-28",
+      "created_count": 16,
+      "completed_count": 8,
+      "overdue_count": 3,
+      "in_progress_count": 10,
+      "revenue_amount": "317434"
+    },
+    {
+      "metric_date": "2025-12-29",
+      "created_count": 18,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 5,
+      "revenue_amount": "351165"
+    },
+    {
+      "metric_date": "2025-12-30",
+      "created_count": 23,
+      "completed_count": 19,
+      "overdue_count": 3,
+      "in_progress_count": 8,
+      "revenue_amount": "408406"
+    },
+    {
+      "metric_date": "2025-12-31",
+      "created_count": 17,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 2,
+      "revenue_amount": "348341"
+    },
+    {
+      "metric_date": "2026-01-01",
+      "created_count": 24,
+      "completed_count": 16,
+      "overdue_count": 5,
+      "in_progress_count": 13,
+      "revenue_amount": "368041"
+    },
+    {
+      "metric_date": "2026-01-02",
+      "created_count": 16,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "386464"
+    },
+    {
+      "metric_date": "2026-01-03",
+      "created_count": 12,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "320794"
+    },
+    {
+      "metric_date": "2026-01-04",
+      "created_count": 16,
+      "completed_count": 10,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "337023"
+    },
+    {
+      "metric_date": "2026-01-05",
+      "created_count": 25,
+      "completed_count": 17,
+      "overdue_count": 5,
+      "in_progress_count": 12,
+      "revenue_amount": "407270"
+    },
+    {
+      "metric_date": "2026-01-06",
+      "created_count": 21,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 2,
+      "revenue_amount": "407491"
+    },
+    {
+      "metric_date": "2026-01-07",
+      "created_count": 18,
+      "completed_count": 20,
+      "overdue_count": 2,
+      "in_progress_count": 1,
+      "revenue_amount": "381593"
+    },
+    {
+      "metric_date": "2026-01-08",
+      "created_count": 20,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 8,
+      "revenue_amount": "384720"
+    },
+    {
+      "metric_date": "2026-01-09",
+      "created_count": 23,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 6,
+      "revenue_amount": "397468"
+    },
+    {
+      "metric_date": "2026-01-10",
+      "created_count": 17,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "373011"
+    },
+    {
+      "metric_date": "2026-01-11",
+      "created_count": 19,
+      "completed_count": 9,
+      "overdue_count": 3,
+      "in_progress_count": 16,
+      "revenue_amount": "334094"
+    },
+    {
+      "metric_date": "2026-01-12",
+      "created_count": 16,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "384917"
+    },
+    {
+      "metric_date": "2026-01-13",
+      "created_count": 20,
+      "completed_count": 13,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "379304"
+    },
+    {
+      "metric_date": "2026-01-14",
+      "created_count": 23,
+      "completed_count": 16,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "385173"
+    },
+    {
+      "metric_date": "2026-01-15",
+      "created_count": 21,
+      "completed_count": 11,
+      "overdue_count": 5,
+      "in_progress_count": 14,
+      "revenue_amount": "361976"
+    },
+    {
+      "metric_date": "2026-01-16",
+      "created_count": 20,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 9,
+      "revenue_amount": "383039"
+    },
+    {
+      "metric_date": "2026-01-17",
+      "created_count": 17,
+      "completed_count": 10,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "359455"
+    },
+    {
+      "metric_date": "2026-01-18",
+      "created_count": 15,
+      "completed_count": 8,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "324821"
+    },
+    {
+      "metric_date": "2026-01-19",
+      "created_count": 21,
+      "completed_count": 19,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "404611"
+    },
+    {
+      "metric_date": "2026-01-20",
+      "created_count": 19,
+      "completed_count": 11,
+      "overdue_count": 3,
+      "in_progress_count": 10,
+      "revenue_amount": "379552"
+    },
+    {
+      "metric_date": "2026-01-21",
+      "created_count": 19,
+      "completed_count": 16,
+      "overdue_count": 3,
+      "in_progress_count": 3,
+      "revenue_amount": "357888"
+    },
+    {
+      "metric_date": "2026-01-22",
+      "created_count": 17,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 1,
+      "revenue_amount": "389060"
+    },
+    {
+      "metric_date": "2026-01-23",
+      "created_count": 15,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 6,
+      "revenue_amount": "347514"
+    },
+    {
+      "metric_date": "2026-01-24",
+      "created_count": 18,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 8,
+      "revenue_amount": "352423"
+    },
+    {
+      "metric_date": "2026-01-25",
+      "created_count": 16,
+      "completed_count": 8,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "324316"
+    },
+    {
+      "metric_date": "2026-01-26",
+      "created_count": 16,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "369880"
+    },
+    {
+      "metric_date": "2026-01-27",
+      "created_count": 22,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "383402"
+    },
+    {
+      "metric_date": "2026-01-28",
+      "created_count": 19,
+      "completed_count": 20,
+      "overdue_count": 1,
+      "in_progress_count": 1,
+      "revenue_amount": "384174"
+    },
+    {
+      "metric_date": "2026-01-29",
+      "created_count": 17,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "381721"
+    },
+    {
+      "metric_date": "2026-01-30",
+      "created_count": 20,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 11,
+      "revenue_amount": "379277"
+    },
+    {
+      "metric_date": "2026-01-31",
+      "created_count": 11,
+      "completed_count": 8,
+      "overdue_count": 2,
+      "in_progress_count": 5,
+      "revenue_amount": "307843"
+    },
+    {
+      "metric_date": "2026-02-01",
+      "created_count": 13,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 3,
+      "revenue_amount": "319863"
+    },
+    {
+      "metric_date": "2026-02-02",
+      "created_count": 16,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "349966"
+    },
+    {
+      "metric_date": "2026-02-03",
+      "created_count": 22,
+      "completed_count": 20,
+      "overdue_count": 2,
+      "in_progress_count": 6,
+      "revenue_amount": "404616"
+    },
+    {
+      "metric_date": "2026-02-04",
+      "created_count": 22,
+      "completed_count": 13,
+      "overdue_count": 6,
+      "in_progress_count": 15,
+      "revenue_amount": "399130"
+    },
+    {
+      "metric_date": "2026-02-05",
+      "created_count": 17,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "348102"
+    },
+    {
+      "metric_date": "2026-02-06",
+      "created_count": 22,
+      "completed_count": 18,
+      "overdue_count": 5,
+      "in_progress_count": 9,
+      "revenue_amount": "404952"
+    },
+    {
+      "metric_date": "2026-02-07",
+      "created_count": 18,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "333366"
+    },
+    {
+      "metric_date": "2026-02-08",
+      "created_count": 17,
+      "completed_count": 10,
+      "overdue_count": 5,
+      "in_progress_count": 13,
+      "revenue_amount": "368194"
+    },
+    {
+      "metric_date": "2026-02-09",
+      "created_count": 22,
+      "completed_count": 14,
+      "overdue_count": 5,
+      "in_progress_count": 14,
+      "revenue_amount": "359937"
+    },
+    {
+      "metric_date": "2026-02-10",
+      "created_count": 20,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "362654"
+    },
+    {
+      "metric_date": "2026-02-11",
+      "created_count": 21,
+      "completed_count": 15,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "373327"
+    },
+    {
+      "metric_date": "2026-02-12",
+      "created_count": 17,
+      "completed_count": 12,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "361420"
+    },
+    {
+      "metric_date": "2026-02-13",
+      "created_count": 18,
+      "completed_count": 16,
+      "overdue_count": 3,
+      "in_progress_count": 7,
+      "revenue_amount": "384299"
+    },
+    {
+      "metric_date": "2026-02-14",
+      "created_count": 12,
+      "completed_count": 10,
+      "overdue_count": 1,
+      "in_progress_count": 3,
+      "revenue_amount": "319775"
+    },
+    {
+      "metric_date": "2026-02-15",
+      "created_count": 13,
+      "completed_count": 9,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "354251"
+    },
+    {
+      "metric_date": "2026-02-16",
+      "created_count": 16,
+      "completed_count": 13,
+      "overdue_count": 4,
+      "in_progress_count": 6,
+      "revenue_amount": "375943"
+    },
+    {
+      "metric_date": "2026-02-17",
+      "created_count": 22,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "386820"
+    },
+    {
+      "metric_date": "2026-02-18",
+      "created_count": 16,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 3,
+      "revenue_amount": "358845"
+    },
+    {
+      "metric_date": "2026-02-19",
+      "created_count": 19,
+      "completed_count": 11,
+      "overdue_count": 4,
+      "in_progress_count": 12,
+      "revenue_amount": "338362"
+    },
+    {
+      "metric_date": "2026-02-20",
+      "created_count": 19,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 1,
+      "revenue_amount": "354728"
+    },
+    {
+      "metric_date": "2026-02-21",
+      "created_count": 16,
+      "completed_count": 11,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "327417"
+    },
+    {
+      "metric_date": "2026-02-22",
+      "created_count": 19,
+      "completed_count": 13,
+      "overdue_count": 5,
+      "in_progress_count": 10,
+      "revenue_amount": "374827"
+    },
+    {
+      "metric_date": "2026-02-23",
+      "created_count": 16,
+      "completed_count": 18,
+      "overdue_count": 2,
+      "in_progress_count": 0,
+      "revenue_amount": "378649"
+    },
+    {
+      "metric_date": "2026-02-24",
+      "created_count": 23,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "399025"
+    },
+    {
+      "metric_date": "2026-02-25",
+      "created_count": 17,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "382844"
+    },
+    {
+      "metric_date": "2026-02-26",
+      "created_count": 18,
+      "completed_count": 12,
+      "overdue_count": 3,
+      "in_progress_count": 11,
+      "revenue_amount": "360688"
+    },
+    {
+      "metric_date": "2026-02-27",
+      "created_count": 23,
+      "completed_count": 20,
+      "overdue_count": 2,
+      "in_progress_count": 5,
+      "revenue_amount": "396435"
+    },
+    {
+      "metric_date": "2026-02-28",
+      "created_count": 15,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "347175"
+    },
+    {
+      "metric_date": "2026-03-01",
+      "created_count": 11,
+      "completed_count": 13,
+      "overdue_count": 1,
+      "in_progress_count": 0,
+      "revenue_amount": "312693"
+    },
+    {
+      "metric_date": "2026-03-02",
+      "created_count": 24,
+      "completed_count": 18,
+      "overdue_count": 4,
+      "in_progress_count": 8,
+      "revenue_amount": "418430"
+    },
+    {
+      "metric_date": "2026-03-03",
+      "created_count": 18,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 5,
+      "revenue_amount": "387990"
+    },
+    {
+      "metric_date": "2026-03-04",
+      "created_count": 18,
+      "completed_count": 17,
+      "overdue_count": 3,
+      "in_progress_count": 6,
+      "revenue_amount": "390275"
+    },
+    {
+      "metric_date": "2026-03-05",
+      "created_count": 22,
+      "completed_count": 14,
+      "overdue_count": 2,
+      "in_progress_count": 10,
+      "revenue_amount": "389629"
+    },
+    {
+      "metric_date": "2026-03-06",
+      "created_count": 23,
+      "completed_count": 17,
+      "overdue_count": 3,
+      "in_progress_count": 11,
+      "revenue_amount": "410560"
+    },
+    {
+      "metric_date": "2026-03-07",
+      "created_count": 20,
+      "completed_count": 9,
+      "overdue_count": 6,
+      "in_progress_count": 15,
+      "revenue_amount": "356212"
+    },
+    {
+      "metric_date": "2026-03-08",
+      "created_count": 12,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 0,
+      "revenue_amount": "324537"
+    },
+    {
+      "metric_date": "2026-03-09",
+      "created_count": 22,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 4,
+      "revenue_amount": "374515"
+    },
+    {
+      "metric_date": "2026-03-10",
+      "created_count": 19,
+      "completed_count": 14,
+      "overdue_count": 4,
+      "in_progress_count": 11,
+      "revenue_amount": "347628"
+    },
+    {
+      "metric_date": "2026-03-11",
+      "created_count": 25,
+      "completed_count": 21,
+      "overdue_count": 2,
+      "in_progress_count": 9,
+      "revenue_amount": "404570"
+    },
+    {
+      "metric_date": "2026-03-12",
+      "created_count": 19,
+      "completed_count": 19,
+      "overdue_count": 2,
+      "in_progress_count": 1,
+      "revenue_amount": "365351"
+    },
+    {
+      "metric_date": "2026-03-13",
+      "created_count": 17,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "366874"
+    },
+    {
+      "metric_date": "2026-03-14",
+      "created_count": 13,
+      "completed_count": 14,
+      "overdue_count": 3,
+      "in_progress_count": 5,
+      "revenue_amount": "366056"
+    },
+    {
+      "metric_date": "2026-03-15",
+      "created_count": 17,
+      "completed_count": 10,
+      "overdue_count": 3,
+      "in_progress_count": 9,
+      "revenue_amount": "353737"
+    },
+    {
+      "metric_date": "2026-03-16",
+      "created_count": 18,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 5,
+      "revenue_amount": "360466"
+    },
+    {
+      "metric_date": "2026-03-17",
+      "created_count": 21,
+      "completed_count": 19,
+      "overdue_count": 4,
+      "in_progress_count": 3,
+      "revenue_amount": "374587"
+    },
+    {
+      "metric_date": "2026-03-18",
+      "created_count": 17,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 7,
+      "revenue_amount": "366995"
+    },
+    {
+      "metric_date": "2026-03-19",
+      "created_count": 20,
+      "completed_count": 19,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "391310"
+    },
+    {
+      "metric_date": "2026-03-20",
+      "created_count": 16,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 7,
+      "revenue_amount": "342006"
+    },
+    {
+      "metric_date": "2026-03-21",
+      "created_count": 15,
+      "completed_count": 14,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "353670"
+    },
+    {
+      "metric_date": "2026-03-22",
+      "created_count": 12,
+      "completed_count": 10,
+      "overdue_count": 4,
+      "in_progress_count": 4,
+      "revenue_amount": "304747"
+    },
+    {
+      "metric_date": "2026-03-23",
+      "created_count": 21,
+      "completed_count": 11,
+      "overdue_count": 6,
+      "in_progress_count": 14,
+      "revenue_amount": "366007"
+    },
+    {
+      "metric_date": "2026-03-24",
+      "created_count": 18,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 3,
+      "revenue_amount": "359215"
+    },
+    {
+      "metric_date": "2026-03-25",
+      "created_count": 16,
+      "completed_count": 16,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "380838"
+    },
+    {
+      "metric_date": "2026-03-26",
+      "created_count": 21,
+      "completed_count": 13,
+      "overdue_count": 3,
+      "in_progress_count": 8,
+      "revenue_amount": "365300"
+    },
+    {
+      "metric_date": "2026-03-27",
+      "created_count": 23,
+      "completed_count": 14,
+      "overdue_count": 5,
+      "in_progress_count": 12,
+      "revenue_amount": "397327"
+    },
+    {
+      "metric_date": "2026-03-28",
+      "created_count": 11,
+      "completed_count": 9,
+      "overdue_count": 1,
+      "in_progress_count": 4,
+      "revenue_amount": "310633"
+    },
+    {
+      "metric_date": "2026-03-29",
+      "created_count": 13,
+      "completed_count": 16,
+      "overdue_count": 4,
+      "in_progress_count": 0,
+      "revenue_amount": "340881"
+    },
+    {
+      "metric_date": "2026-03-30",
+      "created_count": 19,
+      "completed_count": 16,
+      "overdue_count": 1,
+      "in_progress_count": 3,
+      "revenue_amount": "361626"
+    },
+    {
+      "metric_date": "2026-03-31",
+      "created_count": 22,
+      "completed_count": 19,
+      "overdue_count": 1,
+      "in_progress_count": 3,
+      "revenue_amount": "398256"
+    },
+    {
+      "metric_date": "2026-04-01",
+      "created_count": 24,
+      "completed_count": 12,
+      "overdue_count": 4,
+      "in_progress_count": 17,
+      "revenue_amount": "365409"
+    },
+    {
+      "metric_date": "2026-04-02",
+      "created_count": 20,
+      "completed_count": 18,
+      "overdue_count": 1,
+      "in_progress_count": 6,
+      "revenue_amount": "378122"
+    },
+    {
+      "metric_date": "2026-04-03",
+      "created_count": 19,
+      "completed_count": 18,
+      "overdue_count": 2,
+      "in_progress_count": 6,
+      "revenue_amount": "394792"
+    },
+    {
+      "metric_date": "2026-04-04",
+      "created_count": 12,
+      "completed_count": 16,
+      "overdue_count": 3,
+      "in_progress_count": 0,
+      "revenue_amount": "352475"
+    },
+    {
+      "metric_date": "2026-04-05",
+      "created_count": 20,
+      "completed_count": 16,
+      "overdue_count": 2,
+      "in_progress_count": 7,
+      "revenue_amount": "380810"
+    },
+    {
+      "metric_date": "2026-04-06",
+      "created_count": 17,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 1,
+      "revenue_amount": "391976"
+    },
+    {
+      "metric_date": "2026-04-07",
+      "created_count": 17,
+      "completed_count": 17,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "356302"
+    },
+    {
+      "metric_date": "2026-04-08",
+      "created_count": 18,
+      "completed_count": 17,
+      "overdue_count": 2,
+      "in_progress_count": 1,
+      "revenue_amount": "367588"
+    },
+    {
+      "metric_date": "2026-04-09",
+      "created_count": 25,
+      "completed_count": 18,
+      "overdue_count": 3,
+      "in_progress_count": 13,
+      "revenue_amount": "419871"
+    },
+    {
+      "metric_date": "2026-04-10",
+      "created_count": 24,
+      "completed_count": 20,
+      "overdue_count": 3,
+      "in_progress_count": 10,
+      "revenue_amount": "384837"
+    },
+    {
+      "metric_date": "2026-04-11",
+      "created_count": 13,
+      "completed_count": 15,
+      "overdue_count": 1,
+      "in_progress_count": 0,
+      "revenue_amount": "332711"
+    },
+    {
+      "metric_date": "2026-04-12",
+      "created_count": 10,
+      "completed_count": 10,
+      "overdue_count": 1,
+      "in_progress_count": 2,
+      "revenue_amount": "315321"
+    },
+    {
+      "metric_date": "2026-04-13",
+      "created_count": 23,
+      "completed_count": 17,
+      "overdue_count": 5,
+      "in_progress_count": 8,
+      "revenue_amount": "366899"
+    },
+    {
+      "metric_date": "2026-04-14",
+      "created_count": 18,
+      "completed_count": 15,
+      "overdue_count": 3,
+      "in_progress_count": 9,
+      "revenue_amount": "342632"
+    },
+    {
+      "metric_date": "2026-04-15",
+      "created_count": 20,
+      "completed_count": 15,
+      "overdue_count": 2,
+      "in_progress_count": 11,
+      "revenue_amount": "371618"
+    },
+    {
+      "metric_date": "2026-04-16",
+      "created_count": 21,
+      "completed_count": 17,
+      "overdue_count": 4,
+      "in_progress_count": 7,
+      "revenue_amount": "378719"
+    }
+  ]
+}
